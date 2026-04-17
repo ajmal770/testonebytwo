@@ -44,3 +44,23 @@ $(document).ready(function () {
     });
 
 });
+
+$(document).ready(function () {
+
+    // Smooth scroll
+    $(".nav-links a").click(function (e) {
+        e.preventDefault();
+
+        let target = $(this).attr("href");
+
+        $("html, body").animate({
+            scrollTop: $(target).offset().top - 50
+        }, 800);
+    });
+
+    // Button click alert
+    $(".btn").click(function () {
+        alert("Welcome! Let's get started 🚀");
+    });
+
+});
