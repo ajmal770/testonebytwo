@@ -111,11 +111,11 @@
 
           <input type="text" placeholder="Address" required />
 
-          <select required>
+          <select name="paymentMethod" required>
             <option value="">Select Payment Method</option>
-            <option>Cash on Delivery</option>
-            <option>UPI</option>
-            <option>Credit/Debit Card</option>
+            <option value="cash">Cash on Delivery</option>
+            <option value="upi">UPI</option>
+            <option value="card">Credit/Debit Card</option>
           </select>
 
           <button type="submit" class="btn">Place Order</button>
